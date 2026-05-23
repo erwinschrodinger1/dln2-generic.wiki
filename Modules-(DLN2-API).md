@@ -1,5 +1,3 @@
-# Modules (DLN2 API)
-
 DLN2 groups functionality into modules. The host selects a module by sending commands with a specific `handle`.
 
 The canonical reference for command IDs and payload structures is the vendor PDF:
