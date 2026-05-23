@@ -1,5 +1,3 @@
-# Protocol Notes
-
 This project implements the DLN2 USB protocol as used by the Linux `dln2` driver.
 
 Reference documentation (vendor manual): `docs/dln-api-manual.pdf`.
