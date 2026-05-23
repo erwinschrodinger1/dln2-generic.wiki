@@ -2,9 +2,9 @@
 
 ## Pages
 
-- [Build Guide](./Build.md)
-- [Targets](./Targets.md)
-- [Porting](./Porting.md)
-- [Drivers (Abstract Interfaces)](./Drivers.md)
-- [Modules (DLN2 API)](./Modules.md)
-- [Protocol Notes](./Protocol-Notes.md)
+- [Build Guide](Build-Guide)
+- [Targets](Targets)
+- [Porting](Porting)
+- [Drivers (Abstract Interfaces)](Drivers)
+- [Modules (DLN2 API)](Modules)
+- [Protocol Notes](Protocol-Notes)
