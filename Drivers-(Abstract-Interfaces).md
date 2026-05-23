@@ -1,5 +1,3 @@
-# Drivers (Abstract Interfaces)
-
 DLN2 module handlers are platform-agnostic. They call a small set of “driver” interfaces that you must implement per MCU/HAL.
 
 These are C structs full of function pointers (an abstract method table).
