@@ -1,5 +1,3 @@
-# Build Guide
-
 ## Branch Notes
 
 - STM32 example firmware builds on `main`.
