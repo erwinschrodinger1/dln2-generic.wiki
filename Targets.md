@@ -1,5 +1,3 @@
-# Targets
-
 ## STM32
 
 Example firmware lives under `examples/stm-fw-dln2`.
