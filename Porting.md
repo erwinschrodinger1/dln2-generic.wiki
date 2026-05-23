@@ -1,5 +1,3 @@
-# Porting
-
 The DLN2 protocol handling in `src/app/` is designed to be reused across MCUs. Porting to a new target is mostly about wiring three layers:
 
 1. USB device transport (TinyUSB or equivalent)
