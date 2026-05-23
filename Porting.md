@@ -8,6 +8,8 @@ The DLN2 protocol handling in `src/app/` is designed to be reused across MCUs. P
 
 The host expects a vendor-specific interface with a pair of BULK endpoints.
 
+If you intend to use Linux `dln2` drivers out of the box, also ensure your descriptors (VID/PID, interface class, endpoints) match what the kernel driver binds to. See `Linux-Host.md` for udev-based binding and troubleshooting.
+
 In this repo, TinyUSB is used and the glue lives in:
 
 - `src/app/driver.c`: TinyUSB class driver that opens endpoints and forwards transfers to DLN2 core
