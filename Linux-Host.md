@@ -2,11 +2,11 @@ This page documents practical host-side setup when using a DLN2-compatible USB d
 
 The Linux kernel driver sources are:
 
-- `drivers/mfd/dln2.c`
-- `drivers/gpio/gpio-dln2.c`
-- `drivers/i2c/busses/i2c-dln2.c`
-- `drivers/iio/adc/dln2-adc.c`
-- `drivers/spi/spi-dln2.c`
+- [`drivers/mfd/dln2.c`](https://elixir.bootlin.com/linux/latest/source/drivers/mfd/dln2.c)
+- [`drivers/gpio/gpio-dln2.c`](https://elixir.bootlin.com/linux/latest/source/drivers/gpio/gpio-dln2.c)
+- [`drivers/i2c/busses/i2c-dln2.c`](https://elixir.bootlin.com/linux/latest/source/drivers/i2c/busses/i2c-dln2.c)
+- [`drivers/iio/adc/dln2-adc.c`](https://elixir.bootlin.com/linux/latest/source/drivers/iio/adc/dln2-adc.c)
+- [`drivers/spi/spi-dln2.c`](https://elixir.bootlin.com/linux/latest/source/drivers/spi/spi-dln2.c)
 
 ## Device Binding (VID/PID)
 
